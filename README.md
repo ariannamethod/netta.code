@@ -503,7 +503,7 @@ The rest happened because executable code turned out to be an unusually honest h
 
 ## license
 
-GPL-3.0-or-later.
+AGPL-3.0-or-later.
 
 ---
 
